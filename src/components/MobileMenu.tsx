@@ -2,6 +2,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import Link from 'next/link';
 import { createPortal } from 'react-dom';
 import { useEffect, useState } from 'react';
+import type { NavItem } from './nav/useNavData';
 
 const LANGS = [
   { id: 'en', display: 'EN' },
@@ -10,15 +11,10 @@ const LANGS = [
   { id: 'es', display: 'ES' },
 ];
 
-interface NavLink {
-  name: string;
-  path: string;
-  subItems?: NavLink[];
-}
 
 const MobileMenu: React.FC<{
   isOpen: boolean;
-  navData: NavLink[];
+  navData: NavItem[];
   pathname: string;
   setActiveMenu: (name: string | null) => void;
   activeMenu: string | null;
@@ -90,6 +86,28 @@ const MobileMenu: React.FC<{
                 const isActive =
                   pathname === link.path ||
                   (link.path !== '/' && pathname.startsWith(link.path + '/'));
+                if (link.highlight) {
+                  return (
+                    <motion.div
+                      key={link.path}
+                      initial={{ opacity: 0, x: 24 }}
+                      animate={{ opacity: 1, x: 0 }}
+                      exit={{ opacity: 0, x: 24 }}
+                      transition={{ delay: 0.1 + index * 0.06, duration: 0.28, ease: 'easeOut' }}
+                      className="pt-5"
+                    >
+                      <Link
+                        href={link.path}
+                        onClick={closeMenu}
+                        aria-current={isActive ? 'page' : undefined}
+                        className="flex flex-col items-center justify-center rounded-3xl bg-gradient-to-b from-[#e0ac52] to-[#db9824] py-3 text-[#122a30] shadow-[0_10px_30px_-10px_rgba(219,152,36,0.8)]"
+                      >
+                        <span className="text-base font-bold tracking-widest">{link.name}</span>
+                        {link.hint && <span className="text-xs font-semibold opacity-70">{link.hint}</span>}
+                      </Link>
+                    </motion.div>
+                  );
+                }
                 return (
                   <motion.div
                     key={link.path}

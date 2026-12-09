@@ -5,6 +5,7 @@ import { useState, useEffect } from 'react';
 import HeroSection from './HeroSection';
 import InfiniteScrollHash from './InfiniteScrollHash';
 import NewsletterSection from './home/NewsletterSection';
+import TreinoAliadoCard from './home/TreinoAliadoCard';
 import { ToolBoxSkeleton, CarouselSkeleton } from './LoadingSkeletons';
 
 // Lazy load heavy components
@@ -63,6 +64,8 @@ const Home: React.FC = () => {
                 {/* data-cpu-stop marks each "parking" section for the scroll-driven
                     3D computer (ScrollComputer3D uses GSAP ScrollTrigger on these). */}
                 <div data-cpu-stop="0"><HeroSection /></div>
+                {/* No data-cpu-stop: the 3D computer anchors only to the marked sections. */}
+                <TreinoAliadoCard />
                 <div data-cpu-stop="1"><Portal3DSectionGSAP /></div>
                 <div data-cpu-stop="2"><InfiniteScrollHash /></div>
                 <div data-cpu-stop="3"><ToolBox /></div>

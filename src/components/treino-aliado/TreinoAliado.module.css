@@ -1,0 +1,59 @@
+/* Decorative motion of the /treino-aliado page. Everything animates transform/opacity only and is
+   gated behind prefers-reduced-motion; with reduced motion the elements simply stay still. */
+
+.grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at 50% 30%, #000 25%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 30%, #000 25%, transparent 75%);
+}
+
+.blob {
+  filter: blur(110px);
+  border-radius: 9999px;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+}
+
+.floatA,
+.floatB {
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .track {
+    animation: ta-marquee 38s linear infinite;
+  }
+  .floatA {
+    animation: ta-float 7s ease-in-out infinite;
+  }
+  .floatB {
+    animation: ta-float 9s ease-in-out -3s infinite;
+  }
+  .blob {
+    animation: ta-drift 18s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes ta-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes ta-float {
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes ta-drift {
+  to {
+    transform: translate3d(40px, 30px, 0) scale(1.08);
+  }
+}

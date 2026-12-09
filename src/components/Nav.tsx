@@ -13,6 +13,7 @@ const MobileMenu = dynamic(() => import('./MobileMenu'), { ssr: false });
 import SideSocial from './SideSocial';
 import HamburgerMenu from './MenuAnimatedBuguer';
 import LanguageRadio from './nav/LanguageRadio';
+import NavCta from './nav/NavCta';
 import NavLinks from './nav/NavLinks';
 import { useNavData } from './nav/useNavData';
 
@@ -73,7 +74,8 @@ const Nav: React.FC = () => {
                 </div>
 
           <div className="ml-auto lg:ml-0 lg:flex flex-col text text-xs justify-end items-end">
-                <div className="hidden lg:flex items-center z-50">
+                <div className="hidden lg:flex items-center gap-5 z-50">
+                    <NavCta navData={navData} pathname={pathname} />
                     <LanguageRadio language={language} setLanguage={setLanguage} isLoaded={isLoaded} />
                 </div>
 

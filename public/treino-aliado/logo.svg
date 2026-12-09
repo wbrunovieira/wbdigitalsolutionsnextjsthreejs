@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <mask id="fl">
+      <rect x="-40" y="-40" width="592" height="592" fill="#fff"/>
+      <ellipse cx="317" cy="256" rx="140" ry="107" fill="none" stroke="#000" stroke-width="84"/>
+      <rect x="-40" y="256" width="592" height="336" fill="#fff"/>
+    </mask>
+    <mask id="fr">
+      <rect x="-40" y="-40" width="592" height="592" fill="#fff"/>
+      <ellipse cx="195" cy="256" rx="140" ry="107" fill="none" stroke="#000" stroke-width="84"/>
+      <rect x="-40" y="-40" width="592" height="296" fill="#fff"/>
+    </mask>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#29697a"/>
+  <ellipse cx="195" cy="256" rx="140" ry="107" fill="none" stroke="#ffffff" stroke-width="52" mask="url(#fl)"/>
+  <ellipse cx="317" cy="256" rx="140" ry="107" fill="none" stroke="#db9824" stroke-width="52" mask="url(#fr)"/>
+</svg>

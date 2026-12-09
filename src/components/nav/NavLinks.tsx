@@ -15,7 +15,7 @@ const isActivePath = (pathname: string, path: string) =>
 
 const NavLinks: React.FC<NavLinksProps> = ({ navData, pathname, setActiveMenu }) => (
   <div className="hidden lg:flex flex-1 justify-center w-full mt-4">
-    {navData.map((link) => {
+    {navData.filter((link) => !link.highlight).map((link) => {
       const isActive = isActivePath(pathname, link.path);
 
       return (

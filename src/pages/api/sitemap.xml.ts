@@ -24,6 +24,7 @@ const STATIC_PAGES = [
   'contact',
   'websites',
   'systems',
+  'treino-aliado',
   'newsletter',
   'privacy-policy',
   // Legal documents for the rclone OAuth client; Google's consent-screen

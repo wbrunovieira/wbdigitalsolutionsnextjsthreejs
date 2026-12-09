@@ -107,6 +107,7 @@ const Footer: React.FC = () => {
             <li><Link href="/automation" className={FOOTER_LINK}>{currentMessages.assistant}</Link></li>
             <li><Link href="/ai" className={FOOTER_LINK}>{currentMessages.analizy}</Link></li>
             <li><Link href="/ai" className={FOOTER_LINK}>{currentMessages.dataManagement}</Link></li>
+            <li><Link href="/treino-aliado" className={FOOTER_LINK}>Treino Aliado</Link></li>
           </ul>
         </div>
 

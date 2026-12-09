@@ -11,6 +11,10 @@ Stack: TypeScript, React/Next.js, Node/NestJS, Python, Go, Rust, Three.js/WebGL,
 - [Automation](https://www.wbdigitalsolutions.com/automation): workflow automation and integrations
 - [AI](https://www.wbdigitalsolutions.com/ai): AI agents, RAG pipelines and AI-powered product features
 
+## Products
+
+- [Treino Aliado](https://www.wbdigitalsolutions.com/treino-aliado): WB's own software for jiu-jitsu, martial arts and fitness academies and personal trainers: mobile roll call, student app with 3D techniques, workouts, monthly fees by Pix or card and owner finances; product site at https://treinoaliado.com.br
+
 ## Projects (case studies)
 
 - [Revalida Italia](https://www.wbdigitalsolutions.com/projects/revalida-italia): complete online learning platform built from scratch; video lessons, mock exams, smart flashcards, 3D anatomy environments, live Zoom sessions, verifiable certificates; Next.js, NestJS, PostgreSQL, AWS
