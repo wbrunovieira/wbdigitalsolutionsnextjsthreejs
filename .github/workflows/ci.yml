@@ -17,9 +17,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      # pnpm version comes from package.json "packageManager" (single source).
       - uses: pnpm/action-setup@v6
-        with:
-          version: 9
 
       - uses: actions/setup-node@v7
         with:
@@ -69,9 +68,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      # pnpm version comes from package.json "packageManager" (single source).
       - uses: pnpm/action-setup@v6
-        with:
-          version: 9
 
       - uses: actions/setup-node@v7
         with:

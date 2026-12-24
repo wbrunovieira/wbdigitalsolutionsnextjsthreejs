@@ -5,7 +5,7 @@ import '../styles/styles.js';
 import { useEffect } from 'react';
 import { useRouter } from 'next/router';
 import { AppProps } from 'next/app';
-import { motion } from 'framer-motion';
+import dynamic from 'next/dynamic';
 import Script from 'next/script';
 import { GoogleAnalytics } from '@next/third-parties/google';
 import { Analytics } from '@vercel/analytics/react';
@@ -13,9 +13,11 @@ import { SpeedInsights } from '@vercel/speed-insights/next';
 import { LanguageProvider } from '../contexts/LanguageContext';
 import { TranslationProvider } from '../contexts/TranslationContext';
 import Layout from '../components/Layout';
-import CookieConsent from '../components/CookieConsent';
 import Preloader from '../components/Preloader';
 import { captureFirstTouch, enterPage, syncVisibility } from '@/lib/attribution';
+
+// The banner is never part of the first paint, so keep it out of the shared bundle.
+const CookieConsent = dynamic(() => import('../components/CookieConsent'), { ssr: false });
 
 const GA_TRACKING_ID = 'G-PZ3WX1KF35';
 
@@ -98,14 +100,9 @@ function MyApp({ Component, pageProps }: AppProps) {
         <Layout>
           {/* Page transition — OPACITY ONLY on purpose: a transform/filter on this
               ancestor would turn the home's fixed 3D canvas into a scrolling one. */}
-          <motion.div
-            key={router.asPath}
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.4, ease: 'easeOut' }}
-          >
+          <div key={router.asPath} className="animate-[wb-fadein_0.4s_ease-out_both]">
             <Component {...pageProps} />
-          </motion.div>
+          </div>
         </Layout>
         {/* LGPD consent banner — inside the providers so it's localized.
             Hidden on the personal CV subdomains. */}

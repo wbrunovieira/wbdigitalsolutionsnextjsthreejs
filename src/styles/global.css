@@ -47,6 +47,11 @@ html, body {
 
 /* Robust entrance for headings — CSS (not JS) so it can never stall mid-reveal
    and leave text invisible; fill-mode "both" guarantees it ends fully visible. */
+@keyframes wb-fadein {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
 @keyframes wb-fadeup {
     from { opacity: 0; transform: translateY(10px); }
     to { opacity: 1; transform: translateY(0); }
