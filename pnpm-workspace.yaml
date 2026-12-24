@@ -6,3 +6,6 @@ packages:
   - '.'
 allowBuilds:
   '@sentry/cli': true
+  '@tsparticles/engine': false
+  sharp: true
+  unrs-resolver: true
