@@ -25,12 +25,7 @@ const blogPostIds = [
 const languages = ['en', 'es', 'it', 'ptbr'];
 
 // URL locale -> blog content folder under src/locales/blog/
-const URL_LOCALE_TO_BLOG_FOLDER: Record<string, string> = {
-  en: 'en',
-  pt: 'ptbr',
-  it: 'it',
-  es: 'es',
-};
+const URL_LOCALE_TO_BLOG_FOLDER: Record<string, string> = { en: 'en', pt: 'ptbr', it: 'it', es: 'es' };
 
 // Shape of one article section, matching the BlogPost component's text prop.
 interface BlogSection {
