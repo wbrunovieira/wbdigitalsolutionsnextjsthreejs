@@ -1,0 +1,112 @@
+{
+  "title": "Sistema para academia: 6 pontos antes de contratar",
+  "summary": "Chamada, cobrança por Pix, alunos sumindo e financeiro: veja o que um sistema para academia precisa fazer e as perguntas para testar na demonstração.",
+  "category": [
+    "Sistemas",
+    "Academias",
+    "Negócios"
+  ],
+  "author": "Bruno Vieira",
+  "datePublished": "2026-12-24T10:00:00Z",
+  "dateModified": "2026-12-24T10:00:00Z",
+  "thumbnail": "/img/blog/gym-system.jpg",
+  "text": [
+    {
+      "title": "",
+      "content": [
+        "Se a chamada está no caderno, a cobrança no WhatsApp e o caixa na sua cabeça, o problema não é falta de aluno: é falta de visão do que acontece na academia.",
+        "Este guia mostra as seis coisas que um sistema para academia, estúdio de luta ou personal precisa resolver e traz uma pergunta para cada uma, para você testar qualquer fornecedor numa demonstração."
+      ]
+    },
+    {
+      "title": "Controle de presença: chamada pelo celular em segundos",
+      "content": [
+        "A presença é a base de tudo: é ela que diz quem treina, quem está esfriando e quanto o professor entregou no mês. O ideal é marcar na hora, pelo celular, sem lista impressa.",
+        "<span data-tip class='text-custom-purple'>Pergunta para o fornecedor:</span> o professor consegue fazer a chamada na aula, de pé, em dez segundos? E o aluno pode fazer o check-in sozinho, por QR code ou localização?"
+      ]
+    },
+    {
+      "title": "Cobrança de mensalidade com Pix e lembrete automático",
+      "content": [
+        "Cobrar aluno pelo WhatsApp gasta tempo e desgasta a relação. O sistema deve oferecer Pix e cartão, avisar o aluno antes de vencer e mostrar para você quem pagou e quem está em atraso, sem conferir extrato na mão.",
+        "<span data-tip class='text-custom-purple'>Pergunta para o fornecedor:</span> o lembrete sai sozinho? Eu vejo os atrasos do mês numa tela só?",
+        "A cobrança por Pix e cartão do Treino Aliado está detalhada mais abaixo, na seção sobre o produto."
+      ]
+    },
+    {
+      "title": "Como identificar alunos prestes a cancelar",
+      "content": [
+        "Quase ninguém cancela de repente. Antes, o aluno vai espaçando as aulas. Um sistema que mostra quem parou de aparecer dá a chance de uma mensagem simples do professor, que muitas vezes resolve.",
+        "<span data-tip class='text-custom-purple'>Pergunta para o fornecedor:</span> existe uma lista de quem faltou nas últimas semanas, ou eu teria que montar isso numa planilha?"
+      ]
+    },
+    {
+      "title": "App do aluno que ele abre sem ninguém pedir",
+      "content": [
+        "App que ninguém abre não ajuda ninguém. O que faz o aluno voltar ao app é utilidade na hora do treino: o treino do dia, a carga da última vez, a sequência de dias treinados, conquistas e um ranking da academia.",
+        "<span data-tip class='text-custom-purple'>Pergunta para o fornecedor:</span> o aluno tem um motivo para abrir o app sem ninguém pedir?"
+      ]
+    },
+    {
+      "title": "Controle financeiro da academia sem planilha paralela",
+      "content": [
+        "O dono precisa saber quanto entrou, quanto falta pagar e se o mês fechou no azul. Quando o financeiro vive em outra planilha, ele nunca bate com a realidade da academia.",
+        "Procure um sistema em que recebimentos, contas a pagar, resultado do mês e ponto de equilíbrio em número de alunos estejam no mesmo lugar da chamada, com exportação para o contador.",
+        "<span data-tip class='text-custom-purple'>Pergunta para o fornecedor:</span> eu vejo o resultado do mês sem abrir outra ferramenta?"
+      ]
+    },
+    {
+      "title": "Mais de uma modalidade no mesmo sistema",
+      "content": [
+        "Muita academia mistura jiu-jitsu com musculação, natação com funcional ou personal com nutrição. Se o sistema só entende uma modalidade, você acaba com dois sistemas e dois cadastros do mesmo aluno.",
+        "<span data-tip class='text-custom-purple'>Pergunta para o fornecedor:</span> cada aluno vê só o que treina, mesmo com várias modalidades na mesma academia?"
+      ]
+    },
+    {
+      "title": "Sistema grátis serve?",
+      "content": [
+        "Pode servir para começar, desde que você confira o que o plano grátis realmente inclui: limite de alunos, cobrança automática, suporte e se existe taxa por aluno ou por transação.",
+        "Desconfie quando o gratuito não deixa você exportar os seus próprios dados. Trocar de sistema no futuro precisa ser possível sem recomeçar do zero."
+      ]
+    },
+    {
+      "title": "Como migrar da planilha, passo a passo",
+      "content": [
+        "<strong>1.</strong> Exporte a lista de alunos com nome, contato, modalidade e vencimento. <strong>2.</strong> Tire os duplicados e os alunos que já saíram. <strong>3.</strong> Importe uma turma piloto antes de todos. <strong>4.</strong> Rode o sistema e a planilha em paralelo por um mês. <strong>5.</strong> Só então abandone a planilha.",
+        "Peça ao fornecedor para explicar como os seus dados entram antes de fechar. Quem já fez isso muitas vezes responde em dois minutos."
+      ]
+    },
+    {
+      "title": "Checklist rápido antes de contratar",
+      "content": [
+        "Peça uma demonstração com os seus dados e tente fazer, você mesmo, quatro coisas: uma chamada, uma cobrança, ver quem está sumindo e abrir as contas do mês. Se alguma dessas exigir suporte ou planilha, o sistema ainda não resolve o seu dia a dia.",
+        "Pergunte também quem dá suporte, quanto tempo leva para responder e se o contrato prende você a prazo longo. Em academia pequena, atendimento rápido vale tanto quanto recurso.",
+        "Se a sua operação pede algo sob medida, veja também <a href='/systems' class='text-custom-purple underline hover:text-yellowcustom'>como a WB desenvolve plataformas e sistemas</a>."
+      ]
+    },
+    {
+      "title": "Como o Treino Aliado faz isso",
+      "content": [
+        "O Treino Aliado é o sistema que a WB Digital Solutions desenvolve e mantém para academia de jiu-jitsu, lutas, musculação, natação e para personal e nutrição. Ele cobre chamada pelo celular, mensalidade por Pix ou cartão com lembrete, app do aluno com técnicas em 3D, aviso de quem está sumindo e a gestão financeira do mês.",
+        "Já está em uso numa academia de jiu-jitsu de verdade, a Gold Lions Jiu-Jitsu, em Santa Rita do Sapucaí (MG), para chamada e cobrança. Eu desenvolvo o Treino Aliado e acompanho a Gold Lions no dia a dia: sou eu quem implanta, treina a equipe e dá o suporte.",
+        "<a href='/treino-aliado' class='text-custom-purple underline hover:text-yellowcustom'>Peça uma demonstração com os dados da sua academia</a>. O valor depende do tamanho da operação, então é só falar com a gente. O site do produto, <a href='https://treinoaliado.com.br' target='_blank' rel='noopener noreferrer' class='text-custom-purple underline hover:text-yellowcustom'>treinoaliado.com.br</a>, mostra o sistema em funcionamento."
+      ]
+    },
+    {
+      "title": "Perguntas frequentes",
+      "content": [
+        "<strong>Preciso de sistema se tenho poucos alunos?</strong> Se a chamada, a cobrança e o caixa já tomam o seu tempo, sim. Quanto antes os dados estiverem organizados, mais fácil é crescer sem bagunça.",
+        "<strong>Serve para personal e estúdio pequeno?</strong> Sim. O que importa é ter o treino do aluno no celular, a cobrança automática e o controle de quem está treinando.",
+        "<strong>E se eu já uso planilha?</strong> A migração costuma ser por cadastro de alunos. Peça ao fornecedor para explicar como os seus dados entram antes de fechar.",
+        "<strong>O aluno paga como?</strong> Por Pix ou cartão, direto pelo sistema, com lembrete antes de vencer.",
+        "<strong>Quanto custa um sistema para academia?</strong> Varia com o número de alunos, os módulos e o suporte. Compare sempre o que está incluso: cobrança automática, app do aluno, financeiro e atendimento. Desconfie de mensalidade baixa com taxa por aluno ou por transação escondida."
+      ]
+    }
+  ],
+  "images": [
+    "/img/blog/gym-system.jpg"
+  ],
+  "imageSections": [
+    0
+  ]
+}

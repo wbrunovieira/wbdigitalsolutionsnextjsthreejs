@@ -1,0 +1,112 @@
+{
+  "title": "Software para gimnasio: 6 puntos antes de contratar",
+  "summary": "Asistencia, cobro por Pix, alumnos que se alejan y finanzas: qué debe hacer un software para gimnasio y qué preguntas probar en la demo.",
+  "category": [
+    "Sistemas",
+    "Gimnasios",
+    "Negocios"
+  ],
+  "author": "Bruno Vieira",
+  "datePublished": "2026-12-24T10:00:00Z",
+  "dateModified": "2026-12-24T10:00:00Z",
+  "thumbnail": "/img/blog/gym-system.jpg",
+  "images": [
+    "/img/blog/gym-system.jpg"
+  ],
+  "imageSections": [
+    0
+  ],
+  "text": [
+    {
+      "title": "",
+      "content": [
+        "Si la asistencia está en un cuaderno, el cobro por WhatsApp y la caja en tu cabeza, el problema no es la falta de alumnos: es la falta de visión de lo que pasa en el gimnasio.",
+        "Esta guía muestra las seis cosas que un software para gimnasio, escuela de artes marciales o entrenador personal tiene que resolver, con una pregunta para cada una, para que pruebes a cualquier proveedor en una demostración."
+      ]
+    },
+    {
+      "title": "Control de asistencia: lista desde el móvil en segundos",
+      "content": [
+        "La asistencia es la base de todo: dice quién entrena, quién se está enfriando y cuánto entregó el profesor en el mes. Lo ideal es marcarla en el momento, desde el móvil, sin lista impresa.",
+        "<span data-tip class='text-custom-purple'>Pregunta al proveedor:</span> ¿puede el profesor pasar lista en clase, de pie, en diez segundos? ¿Puede el alumno hacer el check-in por su cuenta con código QR o ubicación?"
+      ]
+    },
+    {
+      "title": "Cobro de cuotas con Pix y recordatorio automático",
+      "content": [
+        "Perseguir al alumno por WhatsApp consume tiempo y desgasta la relación. El sistema debe ofrecer Pix y tarjeta, avisar al alumno antes del vencimiento y mostrarte quién pagó y quién está atrasado, sin revisar extractos a mano.",
+        "<span data-tip class='text-custom-purple'>Pregunta al proveedor:</span> ¿el recordatorio sale solo? ¿Veo los atrasos del mes en una sola pantalla?",
+        "El cobro por Pix y tarjeta de Treino Aliado se detalla más abajo, en la sección del producto."
+      ]
+    },
+    {
+      "title": "Cómo detectar alumnos a punto de cancelar",
+      "content": [
+        "Casi nadie cancela de golpe. Antes, el alumno va espaciando las clases. Un sistema que muestra quién dejó de venir da la oportunidad de un mensaje simple del profesor, que muchas veces lo resuelve.",
+        "<span data-tip class='text-custom-purple'>Pregunta al proveedor:</span> ¿hay una lista de quién faltó en las últimas semanas, o tendría que armarla en una planilla?"
+      ]
+    },
+    {
+      "title": "App del alumno que abre sin que nadie se lo pida",
+      "content": [
+        "Una app que nadie abre no ayuda a nadie. Lo que hace volver al alumno es la utilidad a la hora de entrenar: el entrenamiento del día, la carga de la última vez, la racha de días entrenados, logros y un ranking del gimnasio.",
+        "<span data-tip class='text-custom-purple'>Pregunta al proveedor:</span> ¿el alumno tiene un motivo para abrir la app sin que nadie se lo pida?"
+      ]
+    },
+    {
+      "title": "Finanzas del gimnasio sin planilla paralela",
+      "content": [
+        "El dueño necesita saber cuánto entró, cuánto falta pagar y si el mes cerró en positivo. Cuando las finanzas viven en otra planilla, nunca coinciden con la realidad del gimnasio.",
+        "Busca un sistema donde cobros, cuentas por pagar, resultado del mes y punto de equilibrio en número de alumnos estén en el mismo lugar que la asistencia, con exportación para el contador.",
+        "<span data-tip class='text-custom-purple'>Pregunta al proveedor:</span> ¿veo el resultado del mes sin abrir otra herramienta?"
+      ]
+    },
+    {
+      "title": "Más de una disciplina en el mismo sistema",
+      "content": [
+        "Muchos gimnasios mezclan jiu-jitsu con musculación, natación con funcional o entrenamiento personal con nutrición. Si el sistema solo entiende una disciplina, terminas con dos sistemas y dos registros del mismo alumno.",
+        "<span data-tip class='text-custom-purple'>Pregunta al proveedor:</span> ¿cada alumno ve solo lo que entrena, aunque haya varias disciplinas en el mismo gimnasio?"
+      ]
+    },
+    {
+      "title": "¿Sirve un sistema gratis?",
+      "content": [
+        "Puede servir para empezar, siempre que revises qué incluye realmente el plan gratis: límite de alumnos, cobro automático, soporte y si hay comisión por alumno o por transacción.",
+        "Desconfía si el plan gratis no te deja exportar tus propios datos. Cambiar de sistema en el futuro tiene que ser posible sin empezar de cero."
+      ]
+    },
+    {
+      "title": "Cómo migrar desde la planilla, paso a paso",
+      "content": [
+        "<strong>1.</strong> Exporta la lista de alumnos con nombre, contacto, disciplina y vencimiento. <strong>2.</strong> Quita duplicados y alumnos que ya se fueron. <strong>3.</strong> Importa un grupo piloto antes que todos. <strong>4.</strong> Usa el sistema y la planilla en paralelo durante un mes. <strong>5.</strong> Solo entonces abandona la planilla.",
+        "Pide al proveedor que explique cómo entran tus datos antes de comprometerte. Quien ya lo hizo muchas veces responde en dos minutos."
+      ]
+    },
+    {
+      "title": "Lista rápida antes de contratar",
+      "content": [
+        "Pide una demostración con tus propios datos e intenta hacer tú mismo cuatro cosas: pasar lista, cobrar una cuota, ver quién se aleja y abrir las cuentas del mes. Si alguna requiere soporte o una planilla, el sistema todavía no resuelve tu día a día.",
+        "Pregunta también quién da el soporte, cuánto tarda en responder y si el contrato te ata a un plazo largo. En un gimnasio pequeño, una atención rápida vale tanto como las funciones.",
+        "Si tu operación necesita algo a medida, mira también <a href='/systems' class='text-custom-purple underline hover:text-yellowcustom'>cómo WB desarrolla plataformas y sistemas</a>."
+      ]
+    },
+    {
+      "title": "Cómo lo hace Treino Aliado",
+      "content": [
+        "Treino Aliado es el sistema que WB Digital Solutions desarrolla y mantiene para academias de jiu-jitsu, artes marciales, musculación y natación, y para entrenadores personales y nutricionistas. Cubre asistencia en el móvil, cuotas por Pix o tarjeta con recordatorio, app del alumno con técnicas en 3D, aviso de quién se aleja y la gestión financiera del mes.",
+        "Ya está en uso en una academia real de jiu-jitsu, Gold Lions Jiu-Jitsu, en Santa Rita do Sapucaí (MG, Brasil), para asistencia y cobro. Yo desarrollo Treino Aliado y acompaño a Gold Lions día a día: soy quien lo implanta, capacita al equipo y da el soporte.",
+        "<a href='/treino-aliado' class='text-custom-purple underline hover:text-yellowcustom'>Pide una demostración con los datos de tu gimnasio</a>. El valor depende del tamaño de la operación, así que habla con nosotros. El sitio del producto, <a href='https://treinoaliado.com.br' target='_blank' rel='noopener noreferrer' class='text-custom-purple underline hover:text-yellowcustom'>treinoaliado.com.br</a>, muestra el sistema en funcionamiento (solo en portugués)."
+      ]
+    },
+    {
+      "title": "Preguntas frecuentes",
+      "content": [
+        "<strong>¿Necesito un sistema si tengo pocos alumnos?</strong> Si la asistencia, el cobro y la caja ya te quitan tiempo, sí. Cuanto antes estén ordenados los datos, más fácil es crecer sin desorden.",
+        "<strong>¿Sirve para entrenadores personales y estudios pequeños?</strong> Sí. Lo importante es tener el entrenamiento del alumno en el móvil, el cobro automático y el control de quién está entrenando.",
+        "<strong>¿Y si ya uso una planilla?</strong> La migración suele hacerse por el registro de alumnos. Pide al proveedor que explique cómo entran tus datos antes de comprometerte.",
+        "<strong>¿Cómo paga el alumno?</strong> Por Pix o tarjeta, directamente en el sistema, con recordatorio antes del vencimiento.",
+        "<strong>¿Cuánto cuesta un software para gimnasio?</strong> Varía según el número de alumnos, los módulos y el soporte. Compara siempre lo que está incluido: cobro automático, app del alumno, finanzas y atención. Desconfía de una cuota baja con comisión escondida por alumno o por transacción."
+      ]
+    }
+  ]
+}

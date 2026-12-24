@@ -1,0 +1,115 @@
+{
+  "title": "WhatsApp customer service with AI: a guide for SMEs",
+  "summary": "What to automate on WhatsApp with AI, what to leave to people and how to hand the chat to a human without losing the customer.",
+  "category": [
+    "Artificial Intelligence",
+    "WhatsApp",
+    "Customer Service"
+  ],
+  "author": "Bruno Vieira",
+  "datePublished": "2026-12-24T10:00:00Z",
+  "dateModified": "2026-12-24T10:00:00Z",
+  "thumbnail": "/img/blog/whatsapp-ai.jpg",
+  "images": [
+    "/img/blog/whatsapp-ai.jpg"
+  ],
+  "imageSections": [
+    0
+  ],
+  "text": [
+    {
+      "title": "",
+      "content": [
+        "It is 11 pm, the customer asks the price and nobody answers. By morning they have bought from a competitor. That is the gap AI on WhatsApp fills well, as long as you know what to hand to it and what never to let go.",
+        "A Sebrae survey, <a href='https://www.folhape.com.br/economia/inteligencia-artificial-ja-faz-parte-da-rotina-de-negocios-de-pequenos/503105/' target='_blank' rel='noopener noreferrer' class='text-custom-purple underline hover:text-yellowcustom'>cited by Folha PE</a>, lists automating customer service on WhatsApp among the most frequent uses of AI by small business owners. And in February 2026, <a href='https://forbes.com.br/forbes-tech/2026/02/whatsapp-business-lanca-ia-agentica-para-pmes/' target='_blank' rel='noopener noreferrer' class='text-custom-purple underline hover:text-yellowcustom'>Forbes Brasil reported</a> that WhatsApp Business gained agentic AI aimed at small and mid-sized companies.",
+        "Below: what is worth automating, what is not, and how to do it without leaving the customer talking to a robot on their own."
+      ]
+    },
+    {
+      "title": "Start with the basics, which are free",
+      "content": [
+        "Before hiring anything, use what WhatsApp Business already offers: a greeting message, an away message outside business hours, quick replies for the usual questions and a catalogue. Sebrae lists WhatsApp Business among the most accessible options to get started.",
+        "If that already covers your volume, you do not need more. AI comes in when the basics stop being enough."
+      ]
+    },
+    {
+      "title": "When automation is really worth it",
+      "content": [
+        "A few signs it is time: the same set of questions repeats all day, customers wait hours for a simple answer, leads disappear because nobody replied in time, or the team spends the workday copying information from one screen to another.",
+        "This is where the WhatsApp Business API comes in, used through a provider, which is what lets you connect a chatbot, an AI agent and a CRM. It is a bigger step than the app, with provider costs, so check current prices on Meta's official page before deciding."
+      ]
+    },
+    {
+      "title": "What is worth automating in customer service",
+      "content": [
+        "<span class='text-custom-purple'>Repeated questions:</span> opening hours, address, payment methods, lead times, how it works. This is the safest gain, because the answer is always the same.",
+        "<span class='text-custom-purple'>Triage of who arrives:</span> what the person wants, from which city, for when. The agent already gets the context instead of starting from zero.",
+        "<span class='text-custom-purple'>Scheduling and confirmation:</span> booking a time, reminding the customer and reducing no-shows.",
+        "<span class='text-custom-purple'>Outside business hours:</span> reply immediately, collect the request and say a human will follow up in the morning."
+      ]
+    },
+    {
+      "title": "What should stay with a person",
+      "content": [
+        "Price negotiation, complaints, angry customers, sensitive topics and any decision that changes the relationship. The practical rule: if a wrong answer costs you the customer, a person answers.",
+        "Automating everything is the fastest way to make service worse. The goal is to take repetitive work off the team, not the team out of the conversation.",
+        "Want to see what could be automated on your WhatsApp? <a href='/contact' class='text-custom-purple underline hover:text-yellowcustom'>Tell us what repeats the most</a> and we will look at it together."
+      ]
+    },
+    {
+      "title": "WhatsApp chatbot or AI agent: what is the difference",
+      "content": [
+        "A menu chatbot follows a script: \"press 1 for a quote\". It is predictable and cheap, but it jams when the customer writes something off script.",
+        "An AI agent understands free text, answers with your company's data and decides the next step. It is more flexible and needs more care: clear limits on what it may answer and a human reviewing at the start. For most small businesses, the best option is an agent with a few well-defined topics, not one that tries to answer everything.",
+        "The AI agent is the one we explain in <a href='/blog/ai-agents-for-business' class='text-custom-purple underline hover:text-yellowcustom'>AI agents for business</a>. Here the focus is only WhatsApp."
+      ]
+    },
+    {
+      "title": "What it looks like in practice (illustrative example)",
+      "content": [
+        "An invented example to show the design, not a real customer case:",
+        "<strong>Customer:</strong> \"Hi, are you open on Saturday?\"<br/><strong>Assistant:</strong> \"We are open Saturday, 9 am to 1 pm. Want to book a time?\"<br/><strong>Customer:</strong> \"Yes, but I would like to negotiate the price.\"<br/><strong>Assistant:</strong> \"Understood. Prices are handled by our team. I will pass you to a person now, with a summary of the conversation.\"",
+        "The assistant solved what was repetitive and handed what needed negotiation to a person, without the customer repeating anything."
+      ]
+    },
+    {
+      "title": "How to hand the chat from the robot to a human agent",
+      "content": [
+        "The most important point of any service automation is the moment it calls a person. Set clear rules: the customer asked for an agent, the agent is unsure, or the topic is a complaint or a high-value deal.",
+        "When the handover happens, the whole conversation should go with it, so the customer does not repeat everything. And customers must know from the start that they are talking to an automated assistant."
+      ]
+    },
+    {
+      "title": "WhatsApp with AI and data protection: how to avoid a blocked number",
+      "content": [
+        "Mass messages to people who did not ask for them are the fastest route to a blocked number and complaints. Send only to those who consented, with a clear way to opt out.",
+        "Keep the minimum data needed, explain what it is for and let the customer request deletion. Prefer the platform's official channels: unofficial solutions often work, but they expose your number to being blocked."
+      ]
+    },
+    {
+      "title": "Start with a pilot and measure",
+      "content": [
+        "Pick one topic, for example the most common questions or scheduling, and turn the automation on only for it. At first, review the conversations.",
+        "Measure three things: time to first reply, how many conversations were solved without human help and how many leads stopped being lost. If the numbers improved and customers did not complain, widen the scope."
+      ]
+    },
+    {
+      "title": "How WB helps",
+      "content": [
+        "How the first contact works: you tell us what repeats the most on your WhatsApp, we propose a pilot on a single topic, you review the conversations in the first weeks and only then do we widen it. See also <a href='/blog/ai-agents-for-business' class='text-custom-purple underline hover:text-yellowcustom'>what AI agents for business are</a> and <a href='/ai' class='text-custom-purple underline hover:text-yellowcustom'>how we work with AI</a>.",
+        "<a href='/contact' class='text-custom-purple underline hover:text-yellowcustom'>Talk to us through the form or on WhatsApp</a> and start with a small pilot and a clear scope."
+      ]
+    },
+    {
+      "title": "Frequently asked questions",
+      "content": [
+        "<strong>Will AI replace my customer service?</strong> No. It takes over the repetitive part and leaves the conversations that need judgment with a person.",
+        "<strong>Do I need the official WhatsApp API?</strong> For the free app, no. To connect a chatbot, an agent and a CRM safely, yes, through a provider.",
+        "<strong>What if the AI answers wrong?</strong> That is why the scope starts small, conversations are reviewed and delicate topics go to a person.",
+        "<strong>Will customers notice it is a robot?</strong> They should be told. Honest, fast service is usually better received than waiting hours for a reply.",
+        "<strong>How do I see what the agent replied?</strong> In a well-built pilot you read every conversation and correct what is needed. When the agent is unsure, it hands over to a person instead of guessing.",
+        "<strong>How much does it cost to automate WhatsApp?</strong> It depends on volume, the official provider and the scope. Always ask for the platform cost and the development cost to be quoted separately."
+      ]
+    }
+  ]
+}

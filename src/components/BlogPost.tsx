@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { FaQuoteLeft, FaArrowLeft } from 'react-icons/fa';
 import BlogShare from './BlogShare';
+import BlogToc from './blog/BlogToc';
 
 interface Quote {
   text: string;
@@ -25,15 +26,19 @@ interface BlogPostProps {
 }
 
 // URL locale -> Intl tag + localized labels (date + back button).
-const PT = { tag: 'pt-BR', updated: 'Atualizado em', published: 'Publicado em', back: 'Voltar ao Blog' };
-const LOCALE: Record<string, { tag: string; updated: string; published: string; back: string }> = {
-  en: { tag: 'en-US', updated: 'Updated', published: 'Published', back: 'Back to Blog' },
+const PT = { tag: 'pt-BR', updated: 'Atualizado em', published: 'Publicado em', back: 'Voltar ao Blog', toc: 'Neste artigo' };
+const LOCALE: Record<string, { tag: string; updated: string; published: string; back: string; toc: string }> = {
+  en: { tag: 'en-US', updated: 'Updated', published: 'Published', back: 'Back to Blog', toc: 'In this article' },
   pt: PT,
   ptbr: PT,
   'pt-BR': PT,
-  it: { tag: 'it-IT', updated: 'Aggiornato a', published: 'Pubblicato a', back: 'Torna al Blog' },
-  es: { tag: 'es-ES', updated: 'Actualizado en', published: 'Publicado en', back: 'Volver al Blog' },
+  it: { tag: 'it-IT', updated: 'Aggiornato a', published: 'Pubblicato a', back: 'Torna al Blog', toc: 'In questo articolo' },
+  es: { tag: 'es-ES', updated: 'Actualizado en', published: 'Publicado en', back: 'Volver al Blog', toc: 'En este artículo' },
 };
+
+// Paragraphs that start with this marker render as a highlighted tip box.
+const CALLOUT_MARK = '<span data-tip';
+const CALLOUT = 'mt-5 rounded-xl border-l-4 border-yellowcustom bg-[#792990]/[0.05] px-5 py-4';
 
 const BlogPost: React.FC<BlogPostProps> = ({
   title, text, images, category, author, datePublished, dateModified, language, imageSections,
@@ -46,12 +51,16 @@ const BlogPost: React.FC<BlogPostProps> = ({
   const loc = LOCALE[language ?? 'en'] ?? LOCALE.en;
   const fmt = (iso?: string) =>
     iso ? new Date(iso).toLocaleDateString(loc.tag, { year: 'numeric', month: 'long' }) : '';
-  const dateLine = dateModified
+  const isUpdate = !!dateModified && dateModified !== datePublished;
+  const dateLine = isUpdate
     ? `${loc.updated} ${fmt(dateModified)}`
     : datePublished ? `${loc.published} ${fmt(datePublished)}` : '';
 
+  const tocItems = text.flatMap((section, index) => (section.title ? [{ id: `section-${index}`, title: section.title }] : []));
+
   return (
-    <article className="mx-auto max-w-3xl rounded-3xl bg-white p-6 shadow-xl shadow-primary/5 sm:p-10 lg:p-14">
+    <div className="mx-auto flex max-w-[1100px] items-start justify-center gap-12">
+    <article id="blog-article" className="w-full max-w-3xl rounded-3xl bg-white p-6 shadow-xl shadow-primary/5 sm:p-10 lg:p-14">
       {/* Header */}
       <header className="mb-12">
         <div className="mb-5 flex flex-wrap items-center gap-2">
@@ -81,7 +90,7 @@ const BlogPost: React.FC<BlogPostProps> = ({
           const image = imageIndex !== -1 ? images[imageIndex] : null;
 
           return (
-            <section key={index} className="mt-12 first:mt-0">
+            <section key={index} id={section.title ? `section-${index}` : undefined} className="mt-12 scroll-mt-32 first:mt-0">
               {section.title && (
                 <>
                   <span className="mb-3 block h-[3px] w-9 rounded-full bg-yellowcustom" aria-hidden="true" />
@@ -94,7 +103,7 @@ const BlogPost: React.FC<BlogPostProps> = ({
               {section.content.map((paragraph, pIndex) => (
                 <React.Fragment key={pIndex}>
                   <p
-                    className="mt-5 text-[1.06rem] leading-[1.85] text-gray-700 [&_a]:font-medium [&_strong]:font-semibold [&_strong]:text-primary"
+                    className={`${paragraph.startsWith(CALLOUT_MARK) ? CALLOUT : 'mt-5'} text-[1.06rem] leading-[1.85] text-gray-700 [&_a]:font-medium [&_strong]:font-semibold [&_strong]:text-primary`}
                     dangerouslySetInnerHTML={{ __html: paragraph }}
                   />
 
@@ -115,7 +124,7 @@ const BlogPost: React.FC<BlogPostProps> = ({
               {image && (
                 <Image
                   src={image}
-                  alt={`Imagem relacionada ao post ${title}`}
+                  alt={title}
                   width={1600}
                   height={893}
                   className="mt-10 w-full rounded-2xl shadow-lg ring-1 ring-black/5"
@@ -145,6 +154,8 @@ const BlogPost: React.FC<BlogPostProps> = ({
         </Link>
       </div>
     </article>
+    <BlogToc items={tocItems} label={loc.toc} articleId="blog-article" />
+    </div>
   );
 };
 

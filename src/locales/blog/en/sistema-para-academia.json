@@ -1,0 +1,112 @@
+{
+  "title": "Gym management software: 6 things to check before you buy",
+  "summary": "Roll call, Pix billing, students fading and finances: what gym software must do, and the questions to test in a demo.",
+  "category": [
+    "Systems",
+    "Gyms",
+    "Business"
+  ],
+  "author": "Bruno Vieira",
+  "datePublished": "2026-12-24T10:00:00Z",
+  "dateModified": "2026-12-24T10:00:00Z",
+  "thumbnail": "/img/blog/gym-system.jpg",
+  "text": [
+    {
+      "title": "",
+      "content": [
+        "If attendance is in a notebook, fees are chased on WhatsApp and the cash flow lives in your head, the problem is not a lack of students: it is a lack of visibility into your own gym.",
+        "This guide covers the six things software for a gym, martial arts school or personal trainer has to solve, with one question for each, so you can test any vendor in a demo."
+      ]
+    },
+    {
+      "title": "Attendance control: roll call on your phone in seconds",
+      "content": [
+        "Attendance is the base of everything: it tells you who trains, who is cooling off and how much the instructor delivered in the month. Ideally you mark it on the spot, from the phone, with no printed list.",
+        "<span data-tip class='text-custom-purple'>Ask the vendor:</span> can the instructor take roll during class, standing up, in ten seconds? Can students check in on their own by QR code or location?"
+      ]
+    },
+    {
+      "title": "Billing monthly fees with Pix and automatic reminders",
+      "content": [
+        "Chasing students for payment on WhatsApp eats time and strains the relationship. The system should offer Pix and card, warn the student before the due date and show you who paid and who is late, without checking bank statements by hand.",
+        "<span data-tip class='text-custom-purple'>Ask the vendor:</span> does the reminder go out by itself? Can I see the month's overdue payments on one screen?",
+        "Treino Aliado's Pix and card billing is described further down, in the product section."
+      ]
+    },
+    {
+      "title": "How to spot students about to cancel",
+      "content": [
+        "Almost nobody cancels suddenly. First the student spaces out the classes. A system that shows who stopped showing up gives the instructor the chance to send a simple message, which often solves it.",
+        "<span data-tip class='text-custom-purple'>Ask the vendor:</span> is there a list of who missed the last weeks, or would I have to build that in a spreadsheet?"
+      ]
+    },
+    {
+      "title": "A student app they open without being asked",
+      "content": [
+        "An app nobody opens helps nobody. What brings students back is usefulness at workout time: today's workout, the weight from last time, a training streak, achievements and a gym ranking.",
+        "<span data-tip class='text-custom-purple'>Ask the vendor:</span> does the student have a reason to open the app without anyone asking?"
+      ]
+    },
+    {
+      "title": "Gym finances without a side spreadsheet",
+      "content": [
+        "The owner needs to know how much came in, how much is left to pay and whether the month closed in the black. When finances live in another spreadsheet, they never match the reality of the gym.",
+        "Look for a system where receipts, bills to pay, the month's result and the break-even point in number of students sit in the same place as roll call, with export for the accountant.",
+        "<span data-tip class='text-custom-purple'>Ask the vendor:</span> can I see the month's result without opening another tool?"
+      ]
+    },
+    {
+      "title": "More than one discipline in the same system",
+      "content": [
+        "Plenty of gyms mix jiu-jitsu with weight training, swimming with functional training, or personal training with nutrition. If the system only understands one discipline, you end up with two systems and two records of the same student.",
+        "<span data-tip class='text-custom-purple'>Ask the vendor:</span> does each student see only what they train, even with several disciplines in the same gym?"
+      ]
+    },
+    {
+      "title": "Is free software good enough?",
+      "content": [
+        "It can be enough to start, as long as you check what the free plan really includes: student limits, automatic billing, support and whether there is a fee per student or per transaction.",
+        "Be wary when the free plan will not let you export your own data. Switching systems later has to be possible without starting over."
+      ]
+    },
+    {
+      "title": "How to move from a spreadsheet, step by step",
+      "content": [
+        "<strong>1.</strong> Export the student list with name, contact, discipline and due date. <strong>2.</strong> Remove duplicates and students who already left. <strong>3.</strong> Import a pilot class before everyone. <strong>4.</strong> Run the system and the spreadsheet side by side for a month. <strong>5.</strong> Only then drop the spreadsheet.",
+        "Ask the vendor to explain how your data comes in before you commit. Teams that have done it many times answer in two minutes."
+      ]
+    },
+    {
+      "title": "Quick checklist before you buy",
+      "content": [
+        "Ask for a demo with your own data and try four things yourself: take a roll call, charge a fee, see who is fading and open the month's accounts. If any of them needs support or a spreadsheet, the system does not yet solve your day to day.",
+        "Also ask who gives support, how long replies take and whether the contract locks you into a long term. In a small gym, fast support is worth as much as features.",
+        "If your operation needs something custom, see also <a href='/systems' class='text-custom-purple underline hover:text-yellowcustom'>how WB builds platforms and systems</a>."
+      ]
+    },
+    {
+      "title": "How Treino Aliado does it",
+      "content": [
+        "Treino Aliado is the system WB Digital Solutions builds and maintains for jiu-jitsu, martial arts, gym and swimming academies, and for personal trainers and nutritionists. It covers roll call on the phone, monthly fees by Pix or card with reminders, a student app with 3D techniques, a heads-up on who is fading and the month's financial management.",
+        "It is already in use at a real jiu-jitsu academy, Gold Lions Jiu-Jitsu, in Santa Rita do Sapucaí (MG, Brazil), for roll call and billing. I build Treino Aliado and follow Gold Lions day to day: I am the one who deploys it, trains the team and gives support.",
+        "<a href='/treino-aliado' class='text-custom-purple underline hover:text-yellowcustom'>Ask for a demo with your gym's own data</a>. The price depends on the size of the operation, so just talk to us. The product's own site, <a href='https://treinoaliado.com.br' target='_blank' rel='noopener noreferrer' class='text-custom-purple underline hover:text-yellowcustom'>treinoaliado.com.br</a>, shows the system in action (it is in Portuguese only)."
+      ]
+    },
+    {
+      "title": "Frequently asked questions",
+      "content": [
+        "<strong>Do I need software if I have few students?</strong> If roll call, billing and cash flow already take your time, yes. The sooner the data is organised, the easier it is to grow without a mess.",
+        "<strong>Does it suit personal trainers and small studios?</strong> Yes. What matters is having the student's workout on the phone, automatic billing and control over who is training.",
+        "<strong>What if I already use a spreadsheet?</strong> Migration usually goes through the student register. Ask the vendor to explain how your data comes in before you commit.",
+        "<strong>How do students pay?</strong> By Pix or card, straight through the system, with a reminder before the due date.",
+        "<strong>How much does gym software cost?</strong> It varies with the number of students, the modules and the support. Always compare what is included: automatic billing, student app, finances and support. Be wary of a low monthly fee with a hidden fee per student or per transaction."
+      ]
+    }
+  ],
+  "images": [
+    "/img/blog/gym-system.jpg"
+  ],
+  "imageSections": [
+    0
+  ]
+}

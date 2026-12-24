@@ -46,6 +46,8 @@ export const getStaticProps: GetStaticProps = async ({ locale }) => {
 };
 
 const blogList = [
+  { id: 'atendimento-whatsapp-ia' },
+  { id: 'sistema-para-academia' },
   { id: 'ai-agents-for-business' },
   { id: 'do-i-need-a-website' },
   { id: 'how-emotional-design-can' },
@@ -117,7 +119,7 @@ const BlogIndexPage: React.FC<BlogIndexPageProps> = ({ blogIndex, cards }) => {
           className="px-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto mt-16"
           layout
         >
-          <AnimatePresence mode="wait">
+          <AnimatePresence>
             {filteredPosts.length > 0 ? (
               filteredPosts.map(({ id, translation }, index) => (
                 <BlogCard

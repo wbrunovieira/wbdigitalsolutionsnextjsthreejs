@@ -17,6 +17,8 @@ const blogPostIds = [
   'chatgpt-for-smes',
   'increase-pme-sales',
   'ai-agents-for-business',
+  'sistema-para-academia',
+  'atendimento-whatsapp-ia',
 ];
 
 // List of supported languages
