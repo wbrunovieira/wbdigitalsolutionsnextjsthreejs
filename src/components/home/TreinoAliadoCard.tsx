@@ -54,6 +54,7 @@ const TreinoAliadoCard: React.FC = () => {
                 className="font-mono text-sm font-semibold text-[#eac17b] underline decoration-[#db9824]/50 underline-offset-4 transition hover:decoration-[#db9824] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-yellowcustom"
               >
                 {TA_HOST}
+                {t.siteNote && <span className="ml-1.5 text-xs font-normal text-white/60 no-underline">{t.siteNote}</span>}
               </a>
             </div>
           </div>

@@ -35,7 +35,7 @@ export interface TreinoAliadoCopy {
   cta: { title: string; accent: string; sub: string; ctaSite: string; ctaWhats: string; note: string };
   /** What the product is, shown next to its name in the nav so a stranger understands the link. */
   navHint: string;
-  homeCard: { eyebrow: string; title: string; accent: string; text: string; cta: string; chips: string[] };
+  homeCard: { eyebrow: string; title: string; accent: string; text: string; cta: string; chips: string[]; siteNote: string };
   whatsappMessage: string;
 }
 
@@ -117,6 +117,7 @@ export const treinoAliadoCopy: Record<string, TreinoAliadoCopy> = {
       text: 'Chamada pelo celular, app do aluno com técnicas em 3D, mensalidade por Pix ou cartão e as contas do mês. Feito pela WB.',
       cta: 'Conhecer o Treino Aliado',
       chips: ['Chamada', 'App do aluno', 'Mensalidade', 'Financeiro'],
+      siteNote: '',
     },
     whatsappMessage: 'Olá! Vi o Treino Aliado no site da WB e quero conhecer para a minha academia.',
   },
@@ -130,9 +131,9 @@ export const treinoAliadoCopy: Record<string, TreinoAliadoCopy> = {
       title: 'The ally of your academy,',
       accent: 'from the mat to the till.',
       sub: 'Roll call on your phone, workouts in the student app, monthly fees that collect themselves and the month\'s accounts on one screen. Built by the people who write the code and support you up close.',
-      ctaSite: 'Visit the product site',
+      ctaSite: 'Visit the product site (in Portuguese)',
       ctaWhats: 'Talk to WB',
-      urlLabel: 'Visit',
+      urlLabel: 'Visit (site in Portuguese)',
     },
     ribbon: ['Jiu-jitsu', 'Personal training', 'Muay thai', 'Judo', 'Karate', 'Boxing', 'Gym', 'Functional', 'Nutrition', 'Swimming'],
     features: {
@@ -182,7 +183,7 @@ export const treinoAliadoCopy: Record<string, TreinoAliadoCopy> = {
       title: 'Want to see it running',
       accent: 'in your academy?',
       sub: 'We show you the system, understand your business and share the price. The price depends on the size of the operation.',
-      ctaSite: 'Open treinoaliado.com.br',
+      ctaSite: 'Open treinoaliado.com.br (in Portuguese)',
       ctaWhats: 'Chat on WhatsApp',
       note: 'No commitment. Straight answers, no bots.',
     },
@@ -194,6 +195,7 @@ export const treinoAliadoCopy: Record<string, TreinoAliadoCopy> = {
       text: 'Roll call on your phone, a student app with 3D techniques, monthly fees by Pix or card and the month\'s accounts. Built by WB.',
       cta: 'Discover Treino Aliado',
       chips: ['Roll call', 'Student app', 'Monthly fees', 'Finances'],
+      siteNote: '(in Portuguese)',
     },
     whatsappMessage: 'Hello! I saw Treino Aliado on the WB site and I would like to learn more for my academy.',
   },
@@ -207,9 +209,9 @@ export const treinoAliadoCopy: Record<string, TreinoAliadoCopy> = {
       title: 'El aliado de tu academia,',
       accent: 'del tatami a la caja.',
       sub: 'Lista de asistencia en el celular, entrenos en la app del alumno, cuotas que se cobran solas y las cuentas del mes en una sola pantalla. Hecho por quienes escriben el código y te atienden de cerca.',
-      ctaSite: 'Conocer el sitio del producto',
+      ctaSite: 'Conocer el sitio del producto (en portugués)',
       ctaWhats: 'Hablar con WB',
-      urlLabel: 'Visita',
+      urlLabel: 'Visita (sitio en portugués)',
     },
     ribbon: ['Jiu-jitsu', 'Personal', 'Muay thai', 'Judo', 'Karate', 'Boxeo', 'Musculación', 'Funcional', 'Nutrición', 'Natación'],
     features: {
@@ -259,7 +261,7 @@ export const treinoAliadoCopy: Record<string, TreinoAliadoCopy> = {
       title: '¿Quieres verlo funcionando',
       accent: 'en tu academia?',
       sub: 'Te mostramos el sistema, entendemos tu negocio y te pasamos el valor. El valor depende del tamaño de la operación.',
-      ctaSite: 'Abrir treinoaliado.com.br',
+      ctaSite: 'Abrir treinoaliado.com.br (en portugués)',
       ctaWhats: 'Escribir por WhatsApp',
       note: 'Sin compromiso. Respuesta directa, sin robots.',
     },
@@ -271,6 +273,7 @@ export const treinoAliadoCopy: Record<string, TreinoAliadoCopy> = {
       text: 'Lista por celular, app del alumno con técnicas en 3D, cuotas por Pix o tarjeta y las cuentas del mes. Hecho por WB.',
       cta: 'Conocer Treino Aliado',
       chips: ['Asistencia', 'App del alumno', 'Cuotas', 'Finanzas'],
+      siteNote: '(en portugués)',
     },
     whatsappMessage: '¡Hola! Vi Treino Aliado en el sitio de WB y quiero conocerlo para mi academia.',
   },
@@ -284,9 +287,9 @@ export const treinoAliadoCopy: Record<string, TreinoAliadoCopy> = {
       title: 'L\'alleato della tua accademia,',
       accent: 'dal tatami alla cassa.',
       sub: 'Presenze dal cellulare, schede nell\'app dell\'allievo, quote che si incassano da sole e i conti del mese in una sola schermata. Fatto da chi scrive il codice e ti segue da vicino.',
-      ctaSite: 'Scopri il sito del prodotto',
+      ctaSite: 'Scopri il sito del prodotto (in portoghese)',
       ctaWhats: 'Parla con WB',
-      urlLabel: 'Vai su',
+      urlLabel: 'Vai su (sito in portoghese)',
     },
     ribbon: ['Jiu-jitsu', 'Personal', 'Muay thai', 'Judo', 'Karate', 'Boxe', 'Palestra', 'Funzionale', 'Nutrizione', 'Nuoto'],
     features: {
@@ -336,7 +339,7 @@ export const treinoAliadoCopy: Record<string, TreinoAliadoCopy> = {
       title: 'Vuoi vederlo in funzione',
       accent: 'nella tua accademia?',
       sub: 'Ti mostriamo il sistema, capiamo la tua attività e ti diamo il prezzo. Il prezzo dipende dalle dimensioni dell\'attività.',
-      ctaSite: 'Apri treinoaliado.com.br',
+      ctaSite: 'Apri treinoaliado.com.br (in portoghese)',
       ctaWhats: 'Scrivi su WhatsApp',
       note: 'Senza impegno. Risposte dirette, niente bot.',
     },
@@ -348,6 +351,7 @@ export const treinoAliadoCopy: Record<string, TreinoAliadoCopy> = {
       text: 'Presenze dal cellulare, app dell\'allievo con tecniche in 3D, quote con Pix o carta e i conti del mese. Fatto da WB.',
       cta: 'Scopri Treino Aliado',
       chips: ['Presenze', 'App dell\'allievo', 'Quote', 'Finanze'],
+      siteNote: '(in portoghese)',
     },
     whatsappMessage: 'Ciao! Ho visto Treino Aliado sul sito di WB e vorrei conoscerlo per la mia accademia.',
   },
