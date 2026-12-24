@@ -46,7 +46,7 @@ function readBlogPostIds() {
     /* fall through to hardcoded list */
   }
   // Keep in sync with src/pages/blog/[id].tsx blogPostIds.
-  return ['do-i-need-a-website', 'how-emotional-design-can', 'digital-can-transform-company', 'chatgpt-for-smes', 'increase-pme-sales'];
+  return ['do-i-need-a-website', 'how-emotional-design-can', 'digital-can-transform-company', 'chatgpt-for-smes', 'increase-pme-sales', 'ai-agents-for-business', 'sistema-para-academia', 'atendimento-whatsapp-ia'];
 }
 
 /**
@@ -235,6 +235,44 @@ async function fetchHtml(url) {
   }
 }
 
+
+// ---------- Cross-row uniqueness (per locale) ----------
+// Duplicate titles/descriptions inside one locale are a classic SEO warning, so
+// they FAIL. A page whose og:image is another page's card is advisory (WARN):
+// some sections legitimately share a card, but it should stay visible.
+function uniquenessFindings(rows) {
+  const failures = [];
+  const warnings = [];
+  const byLocale = new Map();
+  for (const r of rows) {
+    if (!r.capture) continue;
+    if (!byLocale.has(r.locale)) byLocale.set(r.locale, []);
+    byLocale.get(r.locale).push(r);
+  }
+  for (const [locale, list] of byLocale) {
+    for (const [field, label] of [['title', 'title'], ['description', 'description']]) {
+      const seen = new Map();
+      for (const r of list) {
+        const v = r.capture[field];
+        if (!v) continue;
+        seen.set(v, [...(seen.get(v) ?? []), r.url]);
+      }
+      for (const [v, urls] of seen) {
+        if (urls.length > 1) failures.push({ url: urls.join(' = '), check: `unique-${label}`, detail: `[${locale}] duplicate ${label}: "${v.slice(0, 70)}"` });
+      }
+    }
+    const cards = new Map();
+    for (const r of list) {
+      const v = r.capture.ogImage;
+      if (v) cards.set(v, [...(cards.get(v) ?? []), r.url]);
+    }
+    for (const [v, urls] of cards) {
+      if (urls.length > 1) warnings.push({ url: urls.join(' = '), check: 'shared-og-image', detail: `[${locale}] ${urls.length} pages share ${v}` });
+    }
+  }
+  return { failures, warnings };
+}
+
 async function main() {
   const rows = [];
 
@@ -270,6 +308,12 @@ async function main() {
   const parity = await sitemapParityFailures();
   if (parity.length === 0) console.log(`\nsitemap parity: ${PAGES.length} pages <-> sitemap.xml ✓`);
   failures.push(...parity);
+  const uniq = uniquenessFindings(rows);
+  failures.push(...uniq.failures);
+  if (uniq.warnings.length) {
+    console.log(`\n${uniq.warnings.length} WARNING(S) (do not fail the gate):`);
+    for (const w of uniq.warnings) console.log(`  ! ${w.url} [${w.check}] ${w.detail}`);
+  }
   if (failures.length) {
     console.log(`\n${failures.length} FAILURE(S):`);
     for (const f of failures) console.log(`  ✗ ${f.url} [${f.check}] ${f.detail}`);

@@ -969,6 +969,7 @@
       {
         "id": "6",
         "slug": "ai-agents",
+        "imageUrl": "/img/projects/ai-agents-cover.jpg",
         "title": "Agenti IA",
         "subtitle": "Sistema Multi-agente",
         "description": "Un servizio con nove assistenti specializzati al servizio del CRM e del sistema finanziario: una frase su WhatsApp diventa una spesa categorizzata, la chiamata di vendita torna valutata e la proposta viene scritta e rivista.",
@@ -1165,6 +1166,7 @@
       {
         "id": "14",
         "slug": "financas",
+        "imageUrl": "/img/projects/financas-cover.jpg",
         "title": "Finanze",
         "subtitle": "Finanze e Investimenti",
         "description": "Un sistema per i soldi personali e quelli dell'azienda nello stesso posto: conti con chiusura del mese, estratti carta per ciclo, movimenti stornabili, importazione e riconciliazione dell'estratto conto, e un autocontrollo che segnala incoerenze.",

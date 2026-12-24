@@ -976,6 +976,7 @@
       {
         "id": "6",
         "slug": "ai-agents",
+        "imageUrl": "/img/projects/ai-agents-cover.jpg",
         "title": "AI Agents",
         "subtitle": "Multi-agent System",
         "description": "One service running nine specialised assistants for the CRM and the finance system: a sentence on WhatsApp becomes a categorised expense, a sales call comes back reviewed, and a proposal is drafted and revised.",
@@ -1172,6 +1173,7 @@
       {
         "id": "14",
         "slug": "financas",
+        "imageUrl": "/img/projects/financas-cover.jpg",
         "title": "Finances",
         "subtitle": "Finance & Investments",
         "description": "A system for personal and company money in one place: accounts with a month close, card invoice cycles, entries you can reverse, bank statement import with reconciliation, and a self-check that reports inconsistent state.",
